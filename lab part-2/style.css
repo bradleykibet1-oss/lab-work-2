@@ -1,0 +1,163 @@
+style
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    color: #1f2937;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+    background: #0f172a;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin: 10px 0 20px;
+    font-size: 1.2rem;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+/* GitHub */
+.github {
+    background: #111827;
+    color: white;
+}
+.github:hover {
+    background: #374151;
+}
+
+/* LinkedIn */
+.linkedin {
+    background: #0a66c2;
+    color: white;
+}
+.linkedin:hover {
+    background: #004182;
+}
+
+/* CV */
+.cv {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+.cv:hover {
+    background: white;
+    color: #1e3a8a;
+}
+
+/* SECTIONS */
+section {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* SKILLS */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills li {
+    background: #e0ecff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    list-style: none;
+}
+
+/* PROJECTS */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card img {
+    width: 100%;
+}
+
+.project-card .content {
+    padding: 15px;
+}
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
